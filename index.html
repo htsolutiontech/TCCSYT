@@ -215,7 +215,7 @@ const segLv=(counts)=>`<div class="seg" role="tablist">${['Tất cả','Mức 1'
 
 function home(){
   const rec=ST.r.map(c=>BY[c]).filter(Boolean);
-  M.innerHTML=`<h1>Tra cứu tiêu chuẩn chất lượng nâng cao đối với bệnh viện</h1>
+  M.innerHTML=`<h1>Tra cứu tiêu chuẩn chất lượng nâng cao đối với bệnh viện- Hệ thống tuân thủ thông tin dữ liệu- không lưu trữ thông tin CSKCB, thông tin chỉ ghi nhận trên máy tính của user, không lưu trên database khác bất kỳ</h1>
   <p class="lead">${S.length} tiêu chuẩn · ${CR.length} tiêu chí · gõ không dấu cũng được, nhấn <kbd>/</kbd> để tìm nhanh.</p>
   <div class="chips">${['chuyển đổi số','trí tuệ nhân tạo','bệnh án điện tử','thiết bị y tế','báo động đỏ','sự cố','vệ sinh tay','kháng sinh','té ngã'].map(k=>`<button class="chip" data-act="k" data-v="${k}">${k[0].toUpperCase()+k.slice(1)}</button>`).join('')}</div>
   ${rec.length?`<div class="sec">Xem gần đây</div>${rec.map(s=>`<a class="row" href="#tc-${hid(s.code)}"><code>${s.code}</code><span>${esc(s.t)}</span></a>`).join('')}`:''}
